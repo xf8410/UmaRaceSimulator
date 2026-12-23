@@ -1,6 +1,7 @@
 {
   "name": "redux_uma",
   "version": "0.1.0",
+  "description": "赛马娘比赛模拟器（2021 早期版汉化）：React-Redux 练习项目，参数为 2021 年社区近似，非现版本数据",
   "private": true,
   "dependencies": {
     "@material-ui/core": "^4.12.3",
