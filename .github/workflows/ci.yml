@@ -1,0 +1,25 @@
+name: CI（汉化构建验证）
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    name: 构建（Node 16，适配 react-scripts 4）
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+      - name: 安装 Node 16
+        uses: actions/setup-node@v4
+        with:
+          node-version: 16
+          cache: npm
+      - name: 安装依赖
+        run: npm ci
+      - name: 构建
+        run: npm run build
+        env:
+          CI: "false"
