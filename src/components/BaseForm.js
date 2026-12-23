@@ -84,7 +84,7 @@ const BaseForm = () => {
 					<TextField id='stamina' name='stamina' value={ umaSetting.stamina } type='number' label='耐力' variant='outlined' onChange={handleSettingChange}/>
 					<TextField id='power' name='power' value={ umaSetting.power } type='number' label='力量' variant='outlined' onChange={handleSettingChange}/>
 					<TextField id='guts' name='guts' value={ umaSetting.guts } type='number' label='根性' variant='outlined' onChange={handleSettingChange}/>
-					<TextField id='wisdom' name='wisdom' value={ umaSetting.wisdom } type='number' label='智慧' variant='outlined' onChange={handleSettingChange}/>
+					<TextField id='wisdom' name='wisdom' value={ umaSetting.wisdom } type='number' label='智力' variant='outlined' onChange={handleSettingChange}/>
 				</FormControl>
 
 				<FormControl required>
@@ -104,7 +104,7 @@ const BaseForm = () => {
 				</FormControl>
 
 				<FormControl required>
-			        <InputLabel id='motivation-label'>心情</InputLabel>
+			        <InputLabel id='motivation-label'>心情（干劲）</InputLabel>
 			        <Select native
 			          labelId='motivation-label'
 			          id='motivation'
@@ -112,15 +112,15 @@ const BaseForm = () => {
 			          value={ option['motivation'] }
 	  		          onChange={ handleOptionChange }
 			        >
-						<option value='0'>絕好調</option>
-						<option value='1'>好調</option>
+						<option value='0'>绝好调</option>
+						<option value='1'>好调</option>
 						<option value='2'>普通</option>
-						<option value='3'>不調</option>
-						<option value='4'>絕不調</option>
+						<option value='3'>不调</option>
+						<option value='4'>绝不调</option>
 			        </Select>
 				</FormControl>
 
-				<Button type="submit" variant="contained" color="primary" />
+				<Button type="submit" variant="contained" color="primary">开始模拟</Button>
 			</form>
 			{ submit && <Simulator /> }
 		</React.Fragment>
