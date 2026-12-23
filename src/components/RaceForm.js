@@ -24,7 +24,7 @@ const RaceForm = () => {
 		}
 		// console.log(avg)
 		avg /= count
-		return <div>{avg}</div>
+		return <div>模拟完成：{count} 次平均位置差（马娘 A − 马娘 B，约全程 2/3 处）为 {avg} 米</div>
 
 	}
 	const umas = [
@@ -82,6 +82,10 @@ const RaceForm = () => {
 
 	return (
 		<React.Fragment>
+			<h1>赛马娘比赛模拟器（2021 早期版 · 汉化）</h1>
+			<p>硬编码条件：阪神草地 2200m（内圈），两匹跑法为「逃」的马娘（适性 A/S/A、心情好调），共模拟 {simulateCount} 次。</p>
+			<p>注意：参数为 2021 年社区近似，非现版本数据；模拟只推进到约全程 2/3 处，结果为该处平均位置差，不是终点差距或胜率。详见仓库 README。</p>
+			<p>{count < simulateCount ? '模拟中：已完成 ' + count + ' / ' + simulateCount + ' 次' : '模拟已完成'}</p>
 			{ count < simulateCount &&
 				<RaceSimulator count={count} resultAdd={resultAdd} umas={umas} option={option} />
 			} {
