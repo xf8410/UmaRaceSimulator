@@ -13,16 +13,16 @@ const Result = () => {
 
 	return (
 		<React.Fragment>
-			aaaaaaaa
+			结果（未完成）
 {/*		    <TableContainer>
 				<Table aria-label="simple table">
 				    <TableHead>
 						<TableRow>
 						    <TableCell>/</TableCell>
-						    <TableCell align="right">序盤</TableCell>
-						    <TableCell align="right">中盤</TableCell>
-						    <TableCell align="right">終盤</TableCell>
-						    <TableCell align="right">最後衝刺</TableCell>
+						    <TableCell align="right">序盘</TableCell>
+						    <TableCell align="right">中盘</TableCell>
+						    <TableCell align="right">终盘</TableCell>
+						    <TableCell align="right">最后冲刺</TableCell>
 						</TableRow>
 				    </TableHead>
 				    
